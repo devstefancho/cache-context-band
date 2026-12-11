@@ -1,0 +1,14 @@
+{
+  "name": "cache-context-band",
+  "description": "Claude Code 입력창 위 cache 남은 시간, context 사용률 띠",
+  "owner": {
+    "name": "devstefancho"
+  },
+  "plugins": [
+    {
+      "name": "cache-context-band",
+      "source": "./",
+      "description": "입력창 위에 prompt cache 남은 시간과 context window 사용률을 한 줄로 보여준다"
+    }
+  ]
+}

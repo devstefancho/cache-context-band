@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "cache-context-band",
+  "version": "0.2.0",
+  "description": "입력창 위에 prompt cache 남은 시간과 context window 사용률을 한 줄로 보여준다",
+  "author": {
+    "name": "devstefancho"
+  },
+  "types": "./types/index.d.ts"
+}
